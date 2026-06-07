@@ -1,0 +1,6 @@
+{
+  "name": "Plants vs. Zombies Word Game",
+  "description": "一个植物大战僵尸主题的背单词游戏。输入15个单词，通过答对正确的中文选项来击败僵尸！在规定时间内答对12个即可通关，支持调整规定时间难度速度。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
